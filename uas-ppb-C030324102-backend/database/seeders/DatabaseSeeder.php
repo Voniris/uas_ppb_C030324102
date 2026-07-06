@@ -15,18 +15,18 @@ class DatabaseSeeder extends Seeder
         $admin = User::create([
             'first_name' => 'Admin',
             'last_name' => 'Studio',
-            'company_name' => 'Poliban Web Studio',
-            'email' => 'admin@poliban.ac.id',
-            'password' => Hash::make('password123'),
+            'company_name' => 'Cialineci',
+            'email' => 'admincia@gmail.com',
+            'password' => Hash::make('atmin123'),
             'role' => 'admin',
         ]);
 
         $client = User::create([
-            'first_name' => 'Ahmad',
-            'last_name' => 'Dani',
-            'company_name' => 'PT Maju Mundur',
-            'email' => 'client@gmail.com',
-            'password' => Hash::make('password123'),
+            'first_name' => 'Najla',
+            'last_name' => 'Khalisha',
+            'company_name' => 'Kim Dokja Company',
+            'email' => 'najla@gmail.com',
+            'password' => Hash::make('dokja123'),
             'role' => 'client',
         ]);
 
